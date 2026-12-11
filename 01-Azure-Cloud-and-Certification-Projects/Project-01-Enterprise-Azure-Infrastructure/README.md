@@ -15,4 +15,4 @@
 
 **Validation approach:** Portal configuration and inspection results are documented separately from end-to-end tests or remediation that were not performed. The project document records known limitations and follow-up considerations.
 
-**Evidence:** The consolidated evidence PDF will be uploaded to this project folder after the documentation review.
+**Evidence:** The consolidated evidence PDF is uploaded to this project .
